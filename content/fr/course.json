@@ -1,0 +1,10 @@
+{
+  "lang": "fr",
+  "levels": [
+    { "id": "a1", "title": "A1 · Başlangıç", "units": [] },
+    { "id": "a2", "title": "A2 · Temel", "units": [] },
+    { "id": "b1", "title": "B1 · Orta", "units": [] },
+    { "id": "b2", "title": "B2 · İyi", "units": [] },
+    { "id": "c1", "title": "C1 · İleri", "units": [] }
+  ]
+}

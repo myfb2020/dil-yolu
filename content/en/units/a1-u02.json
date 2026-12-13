@@ -1,0 +1,97 @@
+{
+  "id": "a1-u02",
+  "level": "a1",
+  "title": "Neleri seversin?",
+  "goal": "Sevdiğin ve sevmediğin şeyleri söylemek.",
+  "vocab": [
+    { "id": "like", "t": "I like…", "tr": "…'i severim", "ex": "I like video games." },
+    { "id": "dontlike", "t": "I don't like…", "tr": "…'i sevmem", "ex": "I don't like horror films." },
+    { "id": "love", "t": "I love…", "tr": "…'e bayılırım", "ex": "I love this song!" },
+    { "id": "favourite", "t": "favourite", "tr": "en sevdiğim", "ex": "My favourite game is Minecraft." },
+    { "id": "doyoulike", "t": "Do you like…?", "tr": "…'i sever misin?", "ex": "Do you like basketball?" },
+    { "id": "yesido", "t": "Yes, I do. / No, I don't.", "tr": "Evet, severim. / Hayır, sevmem.", "ex": "Do you like rap? No, I don't." },
+    { "id": "whatkind", "t": "What kind of…?", "tr": "Ne tür…?", "ex": "What kind of music do you like?" },
+    { "id": "boring", "t": "boring", "tr": "sıkıcı", "ex": "This film is boring." },
+    { "id": "fun", "t": "fun", "tr": "eğlenceli", "ex": "This game is really fun." },
+    { "id": "me_too", "t": "Me too!", "tr": "Ben de!", "ex": "I love pizza. Me too!" },
+    { "id": "really", "t": "Really?", "tr": "Gerçekten mi?", "ex": "Really? I don't like it." },
+    { "id": "song", "t": "song", "tr": "şarkı", "ex": "What's your favourite song?" }
+  ],
+  "dialogues": [
+    {
+      "id": "d1", "topic": "music", "title": "Hangi müziği seversin?",
+      "speakers": { "A": "Zoe", "B": "Kerem" },
+      "lines": [
+        ["A", "What kind of music do you like?", "Ne tür müzik seversin?"],
+        ["B", "I like pop and rap. And you?", "Pop ve rap severim. Ya sen?"],
+        ["A", "I love rock music. I don't like rap.", "Rock müziğe bayılırım. Rap sevmem."],
+        ["B", "Really? What's your favourite band?", "Gerçekten mi? En sevdiğin grup hangisi?"],
+        ["A", "Imagine Dragons. Their songs are great!", "Imagine Dragons. Şarkıları harika!"],
+        ["B", "Me too! I love Believer.", "Ben de! Believer'a bayılıyorum."]
+      ],
+      "questions": [
+        { "q": "Zoe hangi müziği sevmiyor?", "options": ["Rock", "Rap", "Pop"], "a": 1 },
+        { "q": "Zoe'nin en sevdiği grup?", "options": ["Imagine Dragons", "Coldplay", "Queen"], "a": 0 },
+        { "q": "Kerem hangi müzikleri seviyor?", "options": ["Rock ve caz", "Pop ve rap", "Klasik"], "a": 1 }
+      ]
+    },
+    {
+      "id": "d2", "topic": "series", "title": "Dizi sohbeti",
+      "speakers": { "A": "Ben", "B": "Elif" },
+      "lines": [
+        ["A", "Do you like Stranger Things?", "Stranger Things'i sever misin?"],
+        ["B", "Yes, I do! It's my favourite series.", "Evet! En sevdiğim dizi."],
+        ["A", "I like it too, but it's a bit scary.", "Ben de seviyorum ama biraz korkutucu."],
+        ["B", "I don't like comedy series. They're boring.", "Komedi dizilerini sevmem. Sıkıcılar."],
+        ["A", "Really? I love comedy!", "Gerçekten mi? Ben komediye bayılırım!"]
+      ],
+      "questions": [
+        { "q": "Elif'in en sevdiği dizi?", "options": ["Stranger Things", "Friends", "Wednesday"], "a": 0 },
+        { "q": "Ben diziyi nasıl buluyor?", "options": ["Sıkıcı", "Biraz korkutucu", "Komik"], "a": 1 },
+        { "q": "Elif komedi dizileri için ne diyor?", "options": ["Eğlenceli", "Sıkıcı", "Korkutucu"], "a": 1 }
+      ]
+    },
+    {
+      "id": "d3", "topic": "games", "title": "Oyun seçimi",
+      "speakers": { "A": "Max", "B": "Aylin" },
+      "lines": [
+        ["A", "What's your favourite game?", "En sevdiğin oyun ne?"],
+        ["B", "I love Minecraft. It's really fun.", "Minecraft'a bayılırım. Çok eğlenceli."],
+        ["A", "Do you like racing games?", "Yarış oyunlarını sever misin?"],
+        ["B", "No, I don't. I like building games.", "Hayır, sevmem. Yapı oyunlarını severim."],
+        ["A", "I like football games. FIFA is my favourite.", "Futbol oyunlarını severim. En sevdiğim FIFA."],
+        ["B", "Let's play together tonight!", "Bu akşam birlikte oynayalım!"]
+      ],
+      "questions": [
+        { "q": "Aylin hangi tür oyunu sevmiyor?", "options": ["Yarış", "Yapı", "Futbol"], "a": 0 },
+        { "q": "Max'in en sevdiği oyun?", "options": ["Minecraft", "FIFA", "Fortnite"], "a": 1 },
+        { "q": "Ne zaman birlikte oynayacaklar?", "options": ["Yarın", "Bu akşam", "Hafta sonu"], "a": 1 }
+      ]
+    }
+  ],
+  "reading": {
+    "topic": "sports", "title": "Sınıf anketi",
+    "text": "In my class, there are twenty students. Twelve students like football. Five students like basketball. Three students don't like sports. They like video games and music. My favourite sport is volleyball. I play it on Saturdays with my friends. It's really fun!",
+    "questions": [
+      { "q": "Sınıfta kaç öğrenci futbol seviyor?", "options": ["5", "12", "20"], "a": 1 },
+      { "q": "Yazarın en sevdiği spor?", "options": ["Voleybol", "Basketbol", "Futbol"], "a": 0 },
+      { "q": "Yazar ne zaman oynuyor?", "options": ["Cumartesileri", "Her gün", "Pazartesileri"], "a": 0 }
+    ]
+  },
+  "roleplay": [
+    { "tr": "Ne tür müzik sevdiğini söyle.", "ask": "What kind of music do you like?", "answers": ["I like *.", "I love *.", "I like * music."], "model": "I like pop music." },
+    { "tr": "En sevdiğin oyunu söyle.", "ask": "What's your favourite game?", "answers": ["My favourite game is *.", "I love *.", "It's *."], "model": "My favourite game is Minecraft." },
+    { "tr": "Korku filmlerini sevmediğini söyle.", "ask": "Do you like horror films?", "answers": ["No, I don't.", "No, I don't like horror films.", "No I don't like them."], "model": "No, I don't like horror films." },
+    { "tr": "Karşı tarafa futbolu sevip sevmediğini sor.", "ask": "Ask me a question about football.", "answers": ["Do you like football?"], "model": "Do you like football?" }
+  ],
+  "test": [
+    { "type": "listen", "say": "I don't like this song. It's boring.", "q": "Kişi şarkı hakkında ne düşünüyor?", "options": ["Çok güzel", "Sıkıcı", "Eğlenceli"], "a": 1 },
+    { "type": "listen", "say": "My favourite series is Wednesday.", "q": "En sevdiği şey nedir?", "options": ["Bir dizi", "Bir oyun", "Bir şarkı"], "a": 0 },
+    { "type": "listen", "say": "Do you like basketball? Yes, I do!", "q": "Cevap ne?", "options": ["Evet, seviyor", "Hayır, sevmiyor", "Bilmiyor"], "a": 0 },
+    { "type": "choice", "q": "\"Do you like pizza?\" — olumsuz cevap:", "options": ["Yes, I do.", "No, I don't.", "I'm fine."], "a": 1 },
+    { "type": "choice", "q": "\"Me too!\" ne demek?", "options": ["Ben de!", "Gerçekten mi?", "Hayır!"], "a": 0 },
+    { "type": "choice", "q": "\"Eğlenceli\" İngilizcesi:", "options": ["boring", "fun", "scary"], "a": 1 },
+    { "type": "speak", "say": "What kind of music do you like?" },
+    { "type": "speak", "say": "My favourite game is really fun." }
+  ]
+}

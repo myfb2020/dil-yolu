@@ -1,0 +1,99 @@
+{
+  "id": "a1-u01",
+  "level": "a1",
+  "title": "Merhaba! Tanışalım",
+  "goal": "Kendini tanıtmak: adın, yaşın, nereli olduğun.",
+  "vocab": [
+    { "id": "hello", "t": "Hello! / Hi!", "tr": "Merhaba! / Selam!", "ex": "Hi! I'm Leo." },
+    { "id": "name", "t": "My name is…", "tr": "Benim adım…", "ex": "My name is Deniz." },
+    { "id": "from", "t": "I'm from…", "tr": "…'lıyım / …den geliyorum", "ex": "I'm from Turkey." },
+    { "id": "old", "t": "I'm fifteen years old.", "tr": "On beş yaşındayım.", "ex": "I'm fifteen years old. And you?" },
+    { "id": "nice", "t": "Nice to meet you.", "tr": "Tanıştığımıza memnun oldum.", "ex": "Nice to meet you, Mia." },
+    { "id": "howareyou", "t": "How are you?", "tr": "Nasılsın?", "ex": "Hi Tom! How are you?" },
+    { "id": "fine", "t": "I'm fine, thanks.", "tr": "İyiyim, teşekkürler.", "ex": "I'm fine, thanks. And you?" },
+    { "id": "where", "t": "Where are you from?", "tr": "Nerelisin?", "ex": "Where are you from, Sara?" },
+    { "id": "live", "t": "I live in…", "tr": "…'da yaşıyorum.", "ex": "I live in Istanbul." },
+    { "id": "friend", "t": "friend", "tr": "arkadaş", "ex": "This is my friend, Ali." },
+    { "id": "team", "t": "team", "tr": "takım", "ex": "Welcome to the team!" },
+    { "id": "seeyou", "t": "See you later!", "tr": "Sonra görüşürüz!", "ex": "Bye! See you later!" }
+  ],
+  "dialogues": [
+    {
+      "id": "d1", "topic": "games", "title": "Yeni takım arkadaşı",
+      "speakers": { "A": "Leo", "B": "Mia" },
+      "lines": [
+        ["A", "Hi! Are you new on the team?", "Selam! Takımda yeni misin?"],
+        ["B", "Yes, I am. My name is Mia.", "Evet. Benim adım Mia."],
+        ["A", "Nice to meet you, Mia. I'm Leo.", "Tanıştığımıza memnun oldum Mia. Ben Leo."],
+        ["B", "Nice to meet you too. Where are you from?", "Ben de memnun oldum. Nerelisin?"],
+        ["A", "I'm from Canada. And you?", "Kanadalıyım. Ya sen?"],
+        ["B", "I'm from Turkey. I live in Izmir.", "Türkiyeliyim. İzmir'de yaşıyorum."],
+        ["A", "Cool! Let's play!", "Süper! Hadi oynayalım!"]
+      ],
+      "questions": [
+        { "q": "Mia nereli?", "options": ["Kanada", "Türkiye", "İngiltere"], "a": 1 },
+        { "q": "Leo nereli?", "options": ["Kanada", "İzmir", "Amerika"], "a": 0 },
+        { "q": "Mia takımda…", "options": ["kaptan", "yeni", "en iyi oyuncu"], "a": 1 }
+      ]
+    },
+    {
+      "id": "d2", "topic": "sports", "title": "Futbol kulübünde ilk gün",
+      "speakers": { "A": "Coach", "B": "Emre" },
+      "lines": [
+        ["A", "Hello! Welcome to the club. What's your name?", "Merhaba! Kulübe hoş geldin. Adın ne?"],
+        ["B", "Hello! My name is Emre.", "Merhaba! Benim adım Emre."],
+        ["A", "How old are you, Emre?", "Kaç yaşındasın Emre?"],
+        ["B", "I'm fifteen years old.", "On beş yaşındayım."],
+        ["A", "Great. Do you play football at school?", "Harika. Okulda futbol oynuyor musun?"],
+        ["B", "Yes, every week. I love football!", "Evet, her hafta. Futbolu çok seviyorum!"]
+      ],
+      "questions": [
+        { "q": "Emre kaç yaşında?", "options": ["13", "15", "16"], "a": 1 },
+        { "q": "Emre okulda ne sıklıkla futbol oynuyor?", "options": ["Her gün", "Her hafta", "Hiç"], "a": 1 },
+        { "q": "Konuşma nerede geçiyor?", "options": ["Okulda", "Kulüpte", "Evde"], "a": 1 }
+      ]
+    },
+    {
+      "id": "d3", "topic": "travel", "title": "Yaz kampında tanışma",
+      "speakers": { "A": "Sara", "B": "Can" },
+      "lines": [
+        ["A", "Hi there! How are you?", "Selam! Nasılsın?"],
+        ["B", "I'm fine, thanks. And you?", "İyiyim, teşekkürler. Ya sen?"],
+        ["A", "I'm good. I'm Sara. I'm from England.", "İyiyim. Ben Sara. İngiltere'denim."],
+        ["B", "I'm Can. I'm from Turkey.", "Ben Can. Türkiye'denim."],
+        ["A", "Is this your first time at the camp?", "Kampa ilk gelişin mi?"],
+        ["B", "Yes, it is. See you at dinner!", "Evet. Akşam yemeğinde görüşürüz!"]
+      ],
+      "questions": [
+        { "q": "Sara nereli?", "options": ["İngiltere", "Türkiye", "Kanada"], "a": 0 },
+        { "q": "Can kampa daha önce geldi mi?", "options": ["Evet", "Hayır, ilk kez", "Bilinmiyor"], "a": 1 },
+        { "q": "Nerede tekrar görüşecekler?", "options": ["Akşam yemeğinde", "Okulda", "Havalimanında"], "a": 0 }
+      ]
+    }
+  ],
+  "reading": {
+    "topic": "music", "title": "Bir profil sayfası",
+    "text": "Hi! My name is Lina. I'm fifteen years old and I'm from Italy. I live in Rome with my family. I love music. My favourite singer is Billie Eilish. I play the guitar every day. My best friend is Marco. He plays the drums. We have a small band!",
+    "questions": [
+      { "q": "Lina nerede yaşıyor?", "options": ["Roma", "Milano", "İstanbul"], "a": 0 },
+      { "q": "Lina hangi enstrümanı çalıyor?", "options": ["Davul", "Gitar", "Piyano"], "a": 1 },
+      { "q": "Marco ne çalıyor?", "options": ["Davul", "Gitar", "Keman"], "a": 0 }
+    ]
+  },
+  "roleplay": [
+    { "tr": "Adını söyle.", "ask": "Hi! What's your name?", "answers": ["My name is *.", "I'm *.", "I am *."], "model": "My name is Deniz." },
+    { "tr": "Yaşını söyle.", "ask": "How old are you?", "answers": ["I'm * years old.", "I'm *.", "I am * years old."], "model": "I'm fifteen years old." },
+    { "tr": "Nereli olduğunu söyle.", "ask": "Where are you from?", "answers": ["I'm from *.", "I am from *."], "model": "I'm from Turkey." },
+    { "tr": "Nasıl olduğunu söyle ve karşı tarafa sor.", "ask": "How are you?", "answers": ["I'm fine, thanks. And you?", "I'm good, thanks. And you?", "I'm * thanks and you?"], "model": "I'm fine, thanks. And you?" }
+  ],
+  "test": [
+    { "type": "listen", "say": "Nice to meet you.", "q": "Ne duydun?", "options": ["Tanıştığımıza memnun oldum.", "Sonra görüşürüz.", "Nasılsın?"], "a": 0 },
+    { "type": "listen", "say": "I'm from England and I live in London.", "q": "Kişi nerede yaşıyor?", "options": ["İngiltere'de bir köyde", "Londra'da", "İstanbul'da"], "a": 1 },
+    { "type": "listen", "say": "I'm sixteen years old.", "q": "Kişi kaç yaşında?", "options": ["15", "16", "60"], "a": 1 },
+    { "type": "choice", "q": "\"Where are you from?\" sorusuna doğru cevap:", "options": ["I'm fine.", "I'm from Turkey.", "I'm fifteen."], "a": 1 },
+    { "type": "choice", "q": "\"See you later!\" ne demek?", "options": ["Sonra görüşürüz!", "Hoş geldin!", "Adın ne?"], "a": 0 },
+    { "type": "choice", "q": "\"How are you?\" sorusuna doğru cevap:", "options": ["My name is Ali.", "I'm from Izmir.", "I'm fine, thanks."], "a": 2 },
+    { "type": "speak", "say": "Nice to meet you." },
+    { "type": "speak", "say": "I'm from Turkey. I live in Istanbul." }
+  ]
+}

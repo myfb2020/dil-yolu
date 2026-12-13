@@ -1,0 +1,96 @@
+{
+  "id": "a1-u04",
+  "level": "a1",
+  "title": "Neler yapabilirsin?",
+  "goal": "Yeteneklerini söylemek, birini bir şey yapmaya davet etmek.",
+  "vocab": [
+    { "id": "can", "t": "I can…", "tr": "…'ebilirim", "ex": "I can swim." },
+    { "id": "cant", "t": "I can't…", "tr": "…'emem", "ex": "I can't sing very well." },
+    { "id": "canyou", "t": "Can you…?", "tr": "…'ebilir misin?", "ex": "Can you play chess?" },
+    { "id": "verywell", "t": "very well", "tr": "çok iyi", "ex": "She can dance very well." },
+    { "id": "alittle", "t": "a little", "tr": "biraz", "ex": "I can speak English a little." },
+    { "id": "letsplay", "t": "Let's…", "tr": "Hadi …'elim", "ex": "Let's play basketball!" },
+    { "id": "goodidea", "t": "Good idea!", "tr": "İyi fikir!", "ex": "Let's go to the park. Good idea!" },
+    { "id": "sorry", "t": "Sorry, I can't.", "tr": "Üzgünüm, yapamam.", "ex": "Sorry, I can't. I'm busy." },
+    { "id": "practise", "t": "practise", "tr": "pratik yapmak", "ex": "I practise the guitar every day." },
+    { "id": "win", "t": "win", "tr": "kazanmak", "ex": "We can win this match!" },
+    { "id": "help", "t": "Can you help me?", "tr": "Bana yardım edebilir misin?", "ex": "Can you help me with this level?" },
+    { "id": "sure", "t": "Sure!", "tr": "Tabii!", "ex": "Can you help me? Sure!" }
+  ],
+  "dialogues": [
+    {
+      "id": "d1", "topic": "sports", "title": "Basketbol maçı",
+      "speakers": { "A": "Tom", "B": "Selin" },
+      "lines": [
+        ["A", "Can you play basketball?", "Basketbol oynayabilir misin?"],
+        ["B", "Yes, I can. I'm on the school team.", "Evet. Okul takımındayım."],
+        ["A", "Cool! We need one more player on Saturday.", "Süper! Cumartesi bir oyuncuya daha ihtiyacımız var."],
+        ["B", "What time?", "Saat kaçta?"],
+        ["A", "At ten o'clock, in the park.", "Saat onda, parkta."],
+        ["B", "Good idea! Let's win!", "İyi fikir! Hadi kazanalım!"]
+      ],
+      "questions": [
+        { "q": "Selin hangi takımda?", "options": ["Okul takımında", "Kulüp takımında", "Takımı yok"], "a": 0 },
+        { "q": "Maç ne zaman?", "options": ["Cumartesi 10:00", "Pazar 10:00", "Cumartesi 12:00"], "a": 0 },
+        { "q": "Maç nerede?", "options": ["Okulda", "Parkta", "Salonda"], "a": 1 }
+      ]
+    },
+    {
+      "id": "d2", "topic": "music", "title": "Okul konseri",
+      "speakers": { "A": "Ms Brown", "B": "Yusuf" },
+      "lines": [
+        ["A", "Yusuf, can you sing?", "Yusuf, şarkı söyleyebilir misin?"],
+        ["B", "Not very well. But I can play the piano.", "Pek iyi değil. Ama piyano çalabilirim."],
+        ["A", "Great! Can you play at the school concert?", "Harika! Okul konserinde çalabilir misin?"],
+        ["B", "Sure! When is it?", "Tabii! Ne zaman?"],
+        ["A", "Next Friday. Please practise every day.", "Gelecek cuma. Lütfen her gün pratik yap."]
+      ],
+      "questions": [
+        { "q": "Yusuf iyi şarkı söyleyebiliyor mu?", "options": ["Evet, çok iyi", "Pek iyi değil", "Hiç söylemez"], "a": 1 },
+        { "q": "Yusuf hangi enstrümanı çalıyor?", "options": ["Gitar", "Piyano", "Davul"], "a": 1 },
+        { "q": "Konser ne zaman?", "options": ["Bu cuma", "Gelecek cuma", "Yarın"], "a": 1 }
+      ]
+    },
+    {
+      "id": "d3", "topic": "games", "title": "Zor bölüm",
+      "speakers": { "A": "Ece", "B": "Liam" },
+      "lines": [
+        ["A", "Liam, can you help me? I can't finish this level.", "Liam, bana yardım edebilir misin? Bu bölümü bitiremiyorum."],
+        ["B", "Sure! Which level is it?", "Tabii! Hangi bölüm?"],
+        ["A", "Level twelve. The boss is very strong.", "On ikinci bölüm. Boss çok güçlü."],
+        ["B", "I know. Jump first, then use the shield.", "Biliyorum. Önce zıpla, sonra kalkanı kullan."],
+        ["A", "Thanks! I can do it now!", "Teşekkürler! Şimdi yapabilirim!"]
+      ],
+      "questions": [
+        { "q": "Ece hangi bölümde takıldı?", "options": ["10", "12", "20"], "a": 1 },
+        { "q": "Liam'ın tavsiyesi ne?", "options": ["Önce zıpla, sonra kalkan", "Oyunu kapat", "Koş"], "a": 0 },
+        { "q": "Boss nasıl?", "options": ["Çok güçlü", "Çok kolay", "Çok yavaş"], "a": 0 }
+      ]
+    }
+  ],
+  "reading": {
+    "topic": "travel", "title": "Kamp ilanı",
+    "text": "Summer Adventure Camp! Can you swim? Can you ride a bike? Do you want to learn new things? At our camp, you can try climbing, kayaking and camping in the forest. You can make new friends from different countries. The camp is for students from twelve to seventeen years old. You can't bring your phone to the activities!",
+    "questions": [
+      { "q": "Kamp hangi yaştakiler için?", "options": ["12-17", "10-15", "15-20"], "a": 0 },
+      { "q": "Hangisi kampta yapılmıyor?", "options": ["Tırmanış", "Kano", "Paraşüt"], "a": 2 },
+      { "q": "Etkinliklere ne götürülemez?", "options": ["Bisiklet", "Telefon", "Su"], "a": 1 }
+    ]
+  },
+  "roleplay": [
+    { "tr": "Yüzebildiğini söyle.", "ask": "Can you swim?", "answers": ["Yes, I can.", "Yes, I can swim.", "Yes I can swim very well."], "model": "Yes, I can swim." },
+    { "tr": "Şarkı söyleyemediğini söyle.", "ask": "Can you sing?", "answers": ["No, I can't.", "No, I can't sing.", "Not very well."], "model": "No, I can't sing very well." },
+    { "tr": "Daveti kabul et.", "ask": "Let's play football after school!", "answers": ["Good idea!", "Sure!", "OK, good idea!", "Yes, let's play!"], "model": "Good idea!" },
+    { "tr": "Kibarca reddet: meşgulsün.", "ask": "Can you come to the park now?", "answers": ["Sorry, I can't. I'm busy.", "Sorry, I can't."], "model": "Sorry, I can't. I'm busy." }
+  ],
+  "test": [
+    { "type": "listen", "say": "I can play the guitar, but I can't sing.", "q": "Kişi neyi yapamıyor?", "options": ["Gitar çalmak", "Şarkı söylemek", "Dans etmek"], "a": 1 },
+    { "type": "listen", "say": "Let's go to the cinema tonight!", "q": "Öneri ne?", "options": ["Bu akşam sinema", "Yarın park", "Bu akşam maç"], "a": 0 },
+    { "type": "listen", "say": "Sorry, I can't. I'm busy.", "q": "Kişi daveti…", "options": ["kabul ediyor", "reddediyor", "düşünüyor"], "a": 1 },
+    { "type": "choice", "q": "\"Can you help me?\" sorusuna olumlu cevap:", "options": ["Sure!", "Me too!", "I'm from Italy."], "a": 0 },
+    { "type": "choice", "q": "\"She ___ dance very well.\"", "options": ["can", "cans", "is can"], "a": 0 },
+    { "type": "choice", "q": "\"a little\" ne demek?", "options": ["çok", "biraz", "asla"], "a": 1 },
+    { "type": "speak", "say": "Can you help me with this level?" },
+    { "type": "speak", "say": "I can speak English a little." }
+  ]
+}

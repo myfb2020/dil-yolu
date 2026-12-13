@@ -1,0 +1,51 @@
+{
+  "id": "a1-u01",
+  "level": "a1",
+  "title": "Hallo! Tanışalım (örnek ünite)",
+  "goal": "Almanca kendini tanıtmak. Bu ünite yapının dört dilde çalıştığını göstermek için eklendi.",
+  "vocab": [
+    { "id": "hallo", "t": "Hallo!", "tr": "Merhaba!", "ex": "Hallo! Ich bin Lena." },
+    { "id": "heisse", "t": "Ich heiße…", "tr": "Benim adım…", "ex": "Ich heiße Deniz." },
+    { "id": "komme", "t": "Ich komme aus…", "tr": "…'den geliyorum", "ex": "Ich komme aus der Türkei." },
+    { "id": "alt", "t": "Ich bin fünfzehn Jahre alt.", "tr": "On beş yaşındayım.", "ex": "Ich bin fünfzehn Jahre alt." },
+    { "id": "wiegehts", "t": "Wie geht's?", "tr": "Nasılsın?", "ex": "Hallo Tom, wie geht's?" },
+    { "id": "gut", "t": "Gut, danke!", "tr": "İyiyim, teşekkürler!", "ex": "Gut, danke! Und dir?" },
+    { "id": "tschuess", "t": "Tschüss!", "tr": "Hoşça kal!", "ex": "Tschüss, bis morgen!" },
+    { "id": "freut", "t": "Freut mich!", "tr": "Memnun oldum!", "ex": "Ich bin Max. Freut mich!" }
+  ],
+  "dialogues": [
+    {
+      "id": "d1", "topic": "games", "title": "Yeni takım arkadaşı",
+      "speakers": { "A": "Lena", "B": "Emre" },
+      "lines": [
+        ["A", "Hallo! Ich heiße Lena. Und du?", "Merhaba! Benim adım Lena. Ya sen?"],
+        ["B", "Ich heiße Emre. Freut mich!", "Benim adım Emre. Memnun oldum!"],
+        ["A", "Woher kommst du?", "Nerelisin?"],
+        ["B", "Ich komme aus der Türkei.", "Türkiye'denim."],
+        ["A", "Cool! Spielen wir zusammen!", "Süper! Birlikte oynayalım!"]
+      ],
+      "questions": [
+        { "q": "Emre nereli?", "options": ["Almanya", "Türkiye", "Avusturya"], "a": 1 },
+        { "q": "Lena ne öneriyor?", "options": ["Birlikte oynamak", "Okula gitmek", "Yemek yemek"], "a": 0 }
+      ]
+    }
+  ],
+  "reading": {
+    "topic": "music", "title": "Profil",
+    "text": "Hallo! Ich heiße Mia. Ich bin fünfzehn Jahre alt. Ich komme aus Berlin. Ich liebe Musik und ich spiele Gitarre.",
+    "questions": [
+      { "q": "Mia nereli?", "options": ["Berlin", "Münih", "Viyana"], "a": 0 },
+      { "q": "Mia ne çalıyor?", "options": ["Piyano", "Gitar", "Davul"], "a": 1 }
+    ]
+  },
+  "roleplay": [
+    { "tr": "Adını söyle.", "ask": "Wie heißt du?", "answers": ["Ich heiße *.", "Ich bin *."], "model": "Ich heiße Deniz." },
+    { "tr": "Nereli olduğunu söyle.", "ask": "Woher kommst du?", "answers": ["Ich komme aus *."], "model": "Ich komme aus der Türkei." }
+  ],
+  "test": [
+    { "type": "listen", "say": "Ich komme aus Österreich.", "q": "Kişi nereli?", "options": ["Almanya", "Avusturya", "İsviçre"], "a": 1 },
+    { "type": "choice", "q": "\"Tschüss!\" ne demek?", "options": ["Merhaba!", "Hoşça kal!", "Teşekkürler!"], "a": 1 },
+    { "type": "choice", "q": "\"Wie geht's?\" sorusuna cevap:", "options": ["Gut, danke!", "Ich heiße Max.", "Tschüss!"], "a": 0 },
+    { "type": "speak", "say": "Hallo! Ich heiße Deniz." }
+  ]
+}

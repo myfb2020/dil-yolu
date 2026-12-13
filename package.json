@@ -1,0 +1,2 @@
+{ "name": "dil-yolu", "private": true, "type": "module",
+  "scripts": { "test": "node --test tests/*.test.mjs", "check": "node tests/check-content.mjs" } }

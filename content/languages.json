@@ -1,0 +1,15 @@
+{
+  "languages": [
+    { "code": "en", "name": "İngilizce", "native": "English", "flag": "🇬🇧", "voice": "en-US", "status": "active" },
+    { "code": "de", "name": "Almanca", "native": "Deutsch", "flag": "🇩🇪", "voice": "de-DE", "status": "sample" },
+    { "code": "fr", "name": "Fransızca", "native": "Français", "flag": "🇫🇷", "voice": "fr-FR", "status": "empty" },
+    { "code": "it", "name": "İtalyanca", "native": "Italiano", "flag": "🇮🇹", "voice": "it-IT", "status": "empty" }
+  ],
+  "topics": [
+    { "id": "games", "name": "Oyun", "icon": "🎮" },
+    { "id": "series", "name": "Dizi & Film", "icon": "🎬" },
+    { "id": "sports", "name": "Spor", "icon": "⚽" },
+    { "id": "music", "name": "Müzik", "icon": "🎵" },
+    { "id": "travel", "name": "Seyahat", "icon": "✈️" }
+  ]
+}

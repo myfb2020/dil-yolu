@@ -1,0 +1,95 @@
+{
+  "id": "a2-u05",
+  "level": "a2",
+  "title": "Deneyimler ve duygular",
+  "goal": "Daha önce yaptıklarını sormak, duygularını anlatmak.",
+  "vocab": [
+    { "id": "haveyouever", "t": "Have you ever…?", "tr": "Hiç … oldu mu? / Hiç …'dın mı?", "ex": "Have you ever been to Paris?" },
+    { "id": "beento", "t": "I've been to…", "tr": "…'e gittim (bulundum)", "ex": "I've been to Germany twice." },
+    { "id": "never_have", "t": "I've never…", "tr": "Hiç …'madım", "ex": "I've never tried sushi." },
+    { "id": "nervous", "t": "nervous", "tr": "gergin", "ex": "I'm nervous about the exam." },
+    { "id": "excited", "t": "excited", "tr": "heyecanlı", "ex": "I'm so excited about the trip!" },
+    { "id": "proud", "t": "proud", "tr": "gururlu", "ex": "I'm proud of my team." },
+    { "id": "worried", "t": "worried", "tr": "endişeli", "ex": "Don't be worried. It's easy." },
+    { "id": "feel", "t": "How do you feel?", "tr": "Nasıl hissediyorsun?", "ex": "How do you feel today?" },
+    { "id": "dontworry", "t": "Don't worry!", "tr": "Merak etme! / Endişelenme!", "ex": "Don't worry, you can do it!" },
+    { "id": "youcando", "t": "You can do it!", "tr": "Yapabilirsin!", "ex": "Speak slowly. You can do it!" },
+    { "id": "already", "t": "already / yet", "tr": "çoktan / henüz", "ex": "I haven't finished it yet." },
+    { "id": "onceTwice", "t": "once / twice", "tr": "bir kez / iki kez", "ex": "I've seen this film twice." }
+  ],
+  "dialogues": [
+    {
+      "id": "d1", "topic": "travel", "title": "Yurt dışı deneyimi",
+      "speakers": { "A": "Emma", "B": "Poyraz" },
+      "lines": [
+        ["A", "Have you ever been abroad?", "Hiç yurt dışına çıktın mı?"],
+        ["B", "Yes, I've been to Greece once. And you?", "Evet, bir kez Yunanistan'a gittim. Ya sen?"],
+        ["A", "I've been to Spain and Italy. But I've never been to Turkey.", "İspanya ve İtalya'ya gittim. Ama Türkiye'ye hiç gelmedim."],
+        ["B", "You should come! The food is amazing.", "Gelmelisin! Yemekler muhteşem."],
+        ["A", "I'd love to. I'm excited just thinking about it!", "Çok isterim. Düşünmek bile heyecanlandırıyor!"]
+      ],
+      "questions": [
+        { "q": "Poyraz nereye gitmiş?", "options": ["İspanya", "Yunanistan", "İtalya"], "a": 1 },
+        { "q": "Emma hiç nereye gitmemiş?", "options": ["Türkiye", "İspanya", "İtalya"], "a": 0 },
+        { "q": "Poyraz'a göre Türkiye'de ne muhteşem?", "options": ["Hava", "Yemekler", "Deniz"], "a": 1 }
+      ]
+    },
+    {
+      "id": "d2", "topic": "music", "title": "Sahne korkusu",
+      "speakers": { "A": "Duru", "B": "Lucas" },
+      "lines": [
+        ["A", "I'm so nervous. I'm going to sing in front of the whole school.", "Çok gerginim. Bütün okulun önünde şarkı söyleyeceğim."],
+        ["B", "Have you ever sung on stage before?", "Daha önce hiç sahnede şarkı söyledin mi?"],
+        ["A", "No, never. What if I forget the words?", "Hayır, hiç. Ya sözleri unutursam?"],
+        ["B", "Don't worry! You've practised a lot. You can do it!", "Endişelenme! Çok çalıştın. Yapabilirsin!"],
+        ["A", "Thanks. I feel better now.", "Teşekkürler. Şimdi daha iyi hissediyorum."]
+      ],
+      "questions": [
+        { "q": "Duru nasıl hissediyor?", "options": ["Gergin", "Mutlu", "Kızgın"], "a": 0 },
+        { "q": "Duru daha önce sahnede şarkı söyledi mi?", "options": ["Evet, çok", "Bir kez", "Hiç"], "a": 2 },
+        { "q": "Duru neden korkuyor?", "options": ["Sözleri unutmaktan", "Düşmekten", "Geç kalmaktan"], "a": 0 }
+      ]
+    },
+    {
+      "id": "d3", "topic": "games", "title": "Rekor",
+      "speakers": { "A": "Harry", "B": "Toprak" },
+      "lines": [
+        ["A", "Have you finished the new game yet?", "Yeni oyunu bitirdin mi?"],
+        ["B", "Yes, I've already finished it twice!", "Evet, şimdiden iki kez bitirdim!"],
+        ["A", "Wow! I haven't finished the first part yet.", "Vay! Ben daha ilk bölümü bitirmedim."],
+        ["B", "Don't worry, the first part is the hardest.", "Merak etme, ilk bölüm en zoru."],
+        ["A", "I'm proud of you. You're a real gamer!", "Seninle gurur duyuyorum. Gerçek bir oyuncusun!"]
+      ],
+      "questions": [
+        { "q": "Toprak oyunu kaç kez bitirdi?", "options": ["Bir", "İki", "Üç"], "a": 1 },
+        { "q": "Harry nerede kaldı?", "options": ["İlk bölümde", "Son bölümde", "Hiç başlamadı"], "a": 0 },
+        { "q": "Toprak'a göre en zor kısım?", "options": ["İlk bölüm", "Son bölüm", "Orta bölüm"], "a": 0 }
+      ]
+    }
+  ],
+  "reading": {
+    "topic": "sports", "title": "Bir sporcunun hikayesi",
+    "text": "My name is Ayşe and I'm a wheelchair basketball player. I've played for six years. I've been to five countries with my team. Before every match, I feel nervous, but when the game starts, I feel excited. Last year we won the national cup. I was so proud! My advice for you: don't worry about mistakes. Everyone makes them. Just keep practising.",
+    "questions": [
+      { "q": "Ayşe kaç yıldır oynuyor?", "options": ["5", "6", "10"], "a": 1 },
+      { "q": "Maçtan önce nasıl hissediyor?", "options": ["Gergin", "Yorgun", "Sıkılmış"], "a": 0 },
+      { "q": "Ayşe'nin tavsiyesi ne?", "options": ["Hatalardan korkma", "Daha çok uyu", "Yalnız çalış"], "a": 0 }
+    ]
+  },
+  "roleplay": [
+    { "tr": "Hiç Paris'e gitmediğini söyle.", "ask": "Have you ever been to Paris?", "answers": ["No, I haven't.", "No, I've never been to Paris.", "No, never."], "model": "No, I've never been to Paris." },
+    { "tr": "Bugün nasıl hissettiğini söyle.", "ask": "How do you feel today?", "answers": ["I feel *.", "I'm *.", "I feel * today."], "model": "I feel excited today." },
+    { "tr": "Arkadaşını cesaretlendir.", "ask": "I'm worried about the English exam.", "answers": ["Don't worry! You can do it!", "Don't worry.", "You can do it!"], "model": "Don't worry! You can do it!" },
+    { "tr": "Karşı tarafa bir deneyim sor (Have you ever…).", "ask": "Ask me a question with 'Have you ever'.", "answers": ["Have you ever *?"], "model": "Have you ever tried sushi?" }
+  ],
+  "test": [
+    { "type": "listen", "say": "I've never been on a plane.", "q": "Kişi…", "options": ["hiç uçağa binmemiş", "çok uçmuş", "bir kez uçmuş"], "a": 0 },
+    { "type": "listen", "say": "I'm really proud of my little brother.", "q": "Kişi nasıl hissediyor?", "options": ["Gururlu", "Endişeli", "Kızgın"], "a": 0 },
+    { "type": "listen", "say": "I haven't done my homework yet.", "q": "Ödevi…", "options": ["bitirdi", "henüz yapmadı", "yapmayacak"], "a": 1 },
+    { "type": "choice", "q": "\"Have you ever tried sushi?\" — olumsuz cevap:", "options": ["No, I haven't.", "No, I didn't.", "No, I don't."], "a": 0 },
+    { "type": "choice", "q": "\"nervous\" ne demek?", "options": ["gergin", "gururlu", "sakin"], "a": 0 },
+    { "type": "choice", "q": "\"I've seen this film ___.\" (iki kez)", "options": ["once", "twice", "two"], "a": 1 },
+    { "type": "speak", "say": "Have you ever been to London?" },
+    { "type": "speak", "say": "Don't worry, you can do it!" }
+  ]
+}

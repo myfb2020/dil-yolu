@@ -1,0 +1,99 @@
+{
+  "id": "a2-u01",
+  "level": "a2",
+  "title": "Geçen hafta sonu",
+  "goal": "Geçmişte yaptıklarını anlatmak.",
+  "vocab": [
+    { "id": "lastweekend", "t": "last weekend", "tr": "geçen hafta sonu", "ex": "What did you do last weekend?" },
+    { "id": "went", "t": "went (go)", "tr": "gitti(m)", "ex": "I went to the cinema." },
+    { "id": "watched", "t": "watched", "tr": "izledi(m)", "ex": "We watched a great film." },
+    { "id": "played", "t": "played", "tr": "oynadı(m)", "ex": "I played tennis with my dad." },
+    { "id": "saw", "t": "saw (see)", "tr": "gördü(m)", "ex": "I saw my cousins." },
+    { "id": "had", "t": "had a great time", "tr": "çok iyi vakit geçirdim", "ex": "We had a great time at the beach." },
+    { "id": "didnt", "t": "I didn't…", "tr": "…madım", "ex": "I didn't go out. I stayed at home." },
+    { "id": "stayed", "t": "stayed at home", "tr": "evde kaldı(m)", "ex": "It rained, so I stayed at home." },
+    { "id": "yesterday", "t": "yesterday", "tr": "dün", "ex": "Yesterday I was really tired." },
+    { "id": "ago", "t": "two days ago", "tr": "iki gün önce", "ex": "I saw him two days ago." },
+    { "id": "howwas", "t": "How was it?", "tr": "Nasıldı?", "ex": "You went to the match? How was it?" },
+    { "id": "amazing", "t": "amazing", "tr": "muhteşem", "ex": "The concert was amazing!" }
+  ],
+  "dialogues": [
+    {
+      "id": "d1", "topic": "sports", "title": "Maç günü",
+      "speakers": { "A": "Ryan", "B": "Burak" },
+      "lines": [
+        ["A", "What did you do last weekend?", "Geçen hafta sonu ne yaptın?"],
+        ["B", "I went to a football match with my dad.", "Babamla bir futbol maçına gittim."],
+        ["A", "Really? How was it?", "Gerçekten mi? Nasıldı?"],
+        ["B", "It was amazing! Our team won three-one.", "Muhteşemdi! Takımımız üç bir kazandı."],
+        ["A", "Lucky you! I didn't go out. I stayed at home.", "Şanslısın! Ben dışarı çıkmadım. Evde kaldım."],
+        ["B", "Why?", "Neden?"],
+        ["A", "It rained all day, so I watched films.", "Bütün gün yağmur yağdı, ben de film izledim."]
+      ],
+      "questions": [
+        { "q": "Burak kiminle maça gitti?", "options": ["Annesiyle", "Babasıyla", "Arkadaşıyla"], "a": 1 },
+        { "q": "Maç skoru?", "options": ["3-1", "1-3", "2-1"], "a": 0 },
+        { "q": "Ryan neden evde kaldı?", "options": ["Hastaydı", "Yağmur yağdı", "Ödevi vardı"], "a": 1 }
+      ]
+    },
+    {
+      "id": "d2", "topic": "music", "title": "İlk konser",
+      "speakers": { "A": "Asya", "B": "Chloe" },
+      "lines": [
+        ["A", "I went to my first concert on Saturday!", "Cumartesi ilk konserime gittim!"],
+        ["B", "Wow! Who did you see?", "Vay! Kimi gördün?"],
+        ["A", "Dua Lipa. She sang all my favourite songs.", "Dua Lipa. En sevdiğim şarkıların hepsini söyledi."],
+        ["B", "Did you take photos?", "Fotoğraf çektin mi?"],
+        ["A", "Yes, but I didn't use my phone a lot. I danced!", "Evet ama telefonumu çok kullanmadım. Dans ettim!"],
+        ["B", "That sounds great. You had a great time!", "Harika görünüyor. Çok iyi vakit geçirmişsin!"]
+      ],
+      "questions": [
+        { "q": "Konser hangi gündü?", "options": ["Cuma", "Cumartesi", "Pazar"], "a": 1 },
+        { "q": "Asya konserde en çok ne yaptı?", "options": ["Fotoğraf çekti", "Dans etti", "Uyudu"], "a": 1 },
+        { "q": "Bu Asya'nın kaçıncı konseri?", "options": ["İlk", "İkinci", "Beşinci"], "a": 0 }
+      ]
+    },
+    {
+      "id": "d3", "topic": "travel", "title": "Kapadokya gezisi",
+      "speakers": { "A": "Teacher", "B": "Doruk" },
+      "lines": [
+        ["A", "Doruk, where did you go in the holiday?", "Doruk, tatilde nereye gittin?"],
+        ["B", "I went to Cappadocia with my family.", "Ailemle Kapadokya'ya gittim."],
+        ["A", "Did you go in a balloon?", "Balona bindin mi?"],
+        ["B", "Yes! We got up at four in the morning. It was cold.", "Evet! Sabah dörtte kalktık. Soğuktu."],
+        ["A", "What did you see?", "Ne gördün?"],
+        ["B", "I saw the sunrise and hundreds of balloons. It was beautiful.", "Gün doğumunu ve yüzlerce balon gördüm. Çok güzeldi."]
+      ],
+      "questions": [
+        { "q": "Doruk nereye gitti?", "options": ["Antalya", "Kapadokya", "İzmir"], "a": 1 },
+        { "q": "Kaçta kalktılar?", "options": ["4", "6", "8"], "a": 0 },
+        { "q": "Hava nasıldı?", "options": ["Sıcak", "Soğuk", "Yağmurlu"], "a": 1 }
+      ]
+    }
+  ],
+  "reading": {
+    "topic": "games", "title": "Oyun turnuvası haberi",
+    "text": "Last Saturday, our school had its first gaming tournament. Forty students played in teams of four. The tournament started at ten in the morning and finished at six in the evening. The winners were team Blue Fox. They won new headphones. Everyone had a great time, and the school wants to do it again next year.",
+    "questions": [
+      { "q": "Kaç öğrenci katıldı?", "options": ["4", "14", "40"], "a": 2 },
+      { "q": "Kazanan takım ne kazandı?", "options": ["Kulaklık", "Telefon", "Para"], "a": 0 },
+      { "q": "Turnuva kaçta bitti?", "options": ["10:00", "18:00", "20:00"], "a": 1 }
+    ]
+  },
+  "roleplay": [
+    { "tr": "Geçen hafta sonu sinemaya gittiğini söyle.", "ask": "What did you do last weekend?", "answers": ["I went to the cinema.", "I went to the cinema last weekend.", "I went to the cinema with my friends."], "model": "I went to the cinema with my friends." },
+    { "tr": "Filmin muhteşem olduğunu söyle.", "ask": "How was the film?", "answers": ["It was amazing!", "It was amazing.", "It was great!"], "model": "It was amazing!" },
+    { "tr": "Dün dışarı çıkmadığını söyle.", "ask": "Did you go out yesterday?", "answers": ["No, I didn't.", "No, I didn't go out.", "No, I stayed at home."], "model": "No, I didn't. I stayed at home." },
+    { "tr": "Karşı tarafa hafta sonunu sor.", "ask": "Ask me about my weekend.", "answers": ["What did you do last weekend?", "How was your weekend?"], "model": "What did you do last weekend?" }
+  ],
+  "test": [
+    { "type": "listen", "say": "I didn't go to school yesterday. I was ill.", "q": "Kişi dün neden okula gitmedi?", "options": ["Hastaydı", "Tatildi", "Geç kaldı"], "a": 0 },
+    { "type": "listen", "say": "We watched a horror film last night.", "q": "Ne zaman film izlediler?", "options": ["Dün gece", "Geçen hafta", "Bu sabah"], "a": 0 },
+    { "type": "listen", "say": "I saw my grandparents two days ago.", "q": "Büyükanne ve büyükbabasını ne zaman gördü?", "options": ["Dün", "İki gün önce", "İki hafta önce"], "a": 1 },
+    { "type": "choice", "q": "\"go\" fiilinin geçmiş hali:", "options": ["goed", "went", "gone"], "a": 1 },
+    { "type": "choice", "q": "\"I ___ tennis last Sunday.\"", "options": ["play", "played", "playing"], "a": 1 },
+    { "type": "choice", "q": "\"How was it?\" ne demek?", "options": ["Nasıldı?", "Ne zaman?", "Kim?"], "a": 0 },
+    { "type": "speak", "say": "I went to a concert and I had a great time." },
+    { "type": "speak", "say": "It rained, so I stayed at home." }
+  ]
+}

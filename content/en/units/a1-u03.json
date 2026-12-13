@@ -1,0 +1,96 @@
+{
+  "id": "a1-u03",
+  "level": "a1",
+  "title": "Günüm nasıl geçer?",
+  "goal": "Günlük rutinini ve saatleri anlatmak.",
+  "vocab": [
+    { "id": "getup", "t": "get up", "tr": "kalkmak", "ex": "I get up at seven." },
+    { "id": "goschool", "t": "go to school", "tr": "okula gitmek", "ex": "I go to school by bus." },
+    { "id": "homework", "t": "do my homework", "tr": "ödevimi yapmak", "ex": "I do my homework after school." },
+    { "id": "whattime", "t": "What time is it?", "tr": "Saat kaç?", "ex": "What time is it? It's eight o'clock." },
+    { "id": "oclock", "t": "at seven o'clock", "tr": "saat yedide", "ex": "I have breakfast at seven o'clock." },
+    { "id": "half", "t": "half past", "tr": "buçuk", "ex": "It's half past four." },
+    { "id": "everyday", "t": "every day", "tr": "her gün", "ex": "I practise English every day." },
+    { "id": "usually", "t": "usually", "tr": "genellikle", "ex": "I usually watch a series at night." },
+    { "id": "sometimes", "t": "sometimes", "tr": "bazen", "ex": "I sometimes play games." },
+    { "id": "never", "t": "never", "tr": "asla / hiç", "ex": "I never get up early on Sunday." },
+    { "id": "weekend", "t": "at the weekend", "tr": "hafta sonu", "ex": "I sleep late at the weekend." },
+    { "id": "gotobed", "t": "go to bed", "tr": "yatmak", "ex": "I go to bed at eleven." }
+  ],
+  "dialogues": [
+    {
+      "id": "d1", "topic": "sports", "title": "Antrenman saatleri",
+      "speakers": { "A": "Jack", "B": "Defne" },
+      "lines": [
+        ["A", "What time do you get up?", "Kaçta kalkarsın?"],
+        ["B", "I usually get up at six thirty.", "Genellikle altı buçukta kalkarım."],
+        ["A", "That's early! Why?", "Çok erken! Neden?"],
+        ["B", "I go swimming before school.", "Okuldan önce yüzmeye giderim."],
+        ["A", "Every day?", "Her gün mü?"],
+        ["B", "No, three days a week. On Monday, Wednesday and Friday.", "Hayır, haftada üç gün. Pazartesi, çarşamba ve cuma."]
+      ],
+      "questions": [
+        { "q": "Defne kaçta kalkıyor?", "options": ["6:30", "7:00", "6:00"], "a": 0 },
+        { "q": "Okuldan önce ne yapıyor?", "options": ["Koşu", "Yüzme", "Futbol"], "a": 1 },
+        { "q": "Haftada kaç gün?", "options": ["Her gün", "İki gün", "Üç gün"], "a": 2 }
+      ]
+    },
+    {
+      "id": "d2", "topic": "series", "title": "Gece dizi saati",
+      "speakers": { "A": "Mom", "B": "Arda" },
+      "lines": [
+        ["A", "Arda, it's ten o'clock. Go to bed, please.", "Arda, saat on. Lütfen yat."],
+        ["B", "Mom, one more episode, please!", "Anne, bir bölüm daha, lütfen!"],
+        ["A", "Did you do your homework?", "Ödevini yaptın mı?"],
+        ["B", "Yes, I always do my homework after school.", "Evet, ödevimi hep okuldan sonra yaparım."],
+        ["A", "OK. One episode. Then bed!", "Tamam. Bir bölüm. Sonra yatak!"]
+      ],
+      "questions": [
+        { "q": "Saat kaç?", "options": ["9", "10", "11"], "a": 1 },
+        { "q": "Arda ne istiyor?", "options": ["Bir bölüm daha", "Yemek", "Oyun"], "a": 0 },
+        { "q": "Arda ödevini ne zaman yapar?", "options": ["Gece", "Okuldan sonra", "Sabah"], "a": 1 }
+      ]
+    },
+    {
+      "id": "d3", "topic": "games", "title": "Turnuva planı",
+      "speakers": { "A": "Nina", "B": "Kaan" },
+      "lines": [
+        ["A", "The tournament starts at half past seven.", "Turnuva yedi buçukta başlıyor."],
+        ["B", "Oh no. I have dinner at seven.", "Eyvah. Yedide akşam yemeği yerim."],
+        ["A", "That's OK. Dinner is quick, right?", "Sorun değil. Yemek çabuk biter, değil mi?"],
+        ["B", "Yes. I can play at seven thirty.", "Evet. Yedi buçukta oynayabilirim."],
+        ["A", "Great. See you online!", "Harika. Çevrimiçi görüşürüz!"]
+      ],
+      "questions": [
+        { "q": "Turnuva kaçta başlıyor?", "options": ["7:00", "7:30", "8:30"], "a": 1 },
+        { "q": "Kaan saat yedide ne yapıyor?", "options": ["Ödev", "Akşam yemeği", "Uyku"], "a": 1 },
+        { "q": "Nerede buluşacaklar?", "options": ["Okulda", "Çevrimiçi", "Parkta"], "a": 1 }
+      ]
+    }
+  ],
+  "reading": {
+    "topic": "music", "title": "Bir şarkıcının günü",
+    "text": "Ella is a young singer. She gets up at nine o'clock. She has breakfast and then she sings for two hours. In the afternoon, she goes to the studio. She usually records songs with her band. She sometimes has concerts at night. She never goes to bed before midnight!",
+    "questions": [
+      { "q": "Ella kaçta kalkıyor?", "options": ["7", "9", "12"], "a": 1 },
+      { "q": "Öğleden sonra nereye gidiyor?", "options": ["Okula", "Stüdyoya", "Spor salonuna"], "a": 1 },
+      { "q": "Ella gece yarısından önce…", "options": ["hep yatar", "asla yatmaz", "bazen yatar"], "a": 1 }
+    ]
+  },
+  "roleplay": [
+    { "tr": "Kaçta kalktığını söyle.", "ask": "What time do you get up?", "answers": ["I get up at *.", "I usually get up at *.", "At *."], "model": "I get up at seven o'clock." },
+    { "tr": "Okuldan sonra ne yaptığını söyle.", "ask": "What do you do after school?", "answers": ["I *.", "After school I *.", "I usually *."], "model": "I do my homework and play games." },
+    { "tr": "Hafta sonu geç uyuduğunu söyle.", "ask": "What do you do at the weekend?", "answers": ["I sleep late.", "I sleep late at the weekend.", "At the weekend I *."], "model": "I sleep late at the weekend." },
+    { "tr": "Saati sor.", "ask": "Ask me the time.", "answers": ["What time is it?", "Excuse me, what time is it?"], "model": "What time is it?" }
+  ],
+  "test": [
+    { "type": "listen", "say": "I go to bed at eleven o'clock.", "q": "Kişi kaçta yatıyor?", "options": ["10", "11", "12"], "a": 1 },
+    { "type": "listen", "say": "It's half past four.", "q": "Saat kaç?", "options": ["4:30", "4:15", "5:30"], "a": 0 },
+    { "type": "listen", "say": "I never play games on school days.", "q": "Okul günleri oyun oynar mı?", "options": ["Her zaman", "Bazen", "Asla"], "a": 2 },
+    { "type": "choice", "q": "\"Genellikle\" İngilizcesi:", "options": ["never", "usually", "today"], "a": 1 },
+    { "type": "choice", "q": "\"I ___ to school by bus.\"", "options": ["go", "goes", "going"], "a": 0 },
+    { "type": "choice", "q": "\"at the weekend\" ne demek?", "options": ["hafta içi", "hafta sonu", "her gün"], "a": 1 },
+    { "type": "speak", "say": "I usually get up at seven o'clock." },
+    { "type": "speak", "say": "I do my homework after school." }
+  ]
+}

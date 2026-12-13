@@ -1,0 +1,97 @@
+{
+  "id": "a2-u03",
+  "level": "a2",
+  "title": "Karşılaştır ve fikrini söyle",
+  "goal": "İki şeyi karşılaştırmak, fikir belirtmek.",
+  "vocab": [
+    { "id": "better", "t": "better than", "tr": "…'den daha iyi", "ex": "The book is better than the film." },
+    { "id": "worse", "t": "worse than", "tr": "…'den daha kötü", "ex": "This season is worse than the first one." },
+    { "id": "bigger", "t": "bigger / faster / easier", "tr": "daha büyük / hızlı / kolay", "ex": "My new phone is faster." },
+    { "id": "more", "t": "more interesting than", "tr": "…'den daha ilginç", "ex": "History is more interesting than maths." },
+    { "id": "best", "t": "the best", "tr": "en iyi", "ex": "It's the best game of the year." },
+    { "id": "ithink", "t": "I think…", "tr": "Bence…", "ex": "I think this song is too long." },
+    { "id": "inmyopinion", "t": "In my opinion…", "tr": "Bana göre…", "ex": "In my opinion, Messi is the best." },
+    { "id": "agree", "t": "I agree. / I don't agree.", "tr": "Katılıyorum. / Katılmıyorum.", "ex": "I don't agree. Ronaldo is better." },
+    { "id": "because", "t": "because", "tr": "çünkü", "ex": "I like it because it's funny." },
+    { "id": "funny", "t": "funny", "tr": "komik", "ex": "The main character is very funny." },
+    { "id": "exciting", "t": "exciting", "tr": "heyecanlı", "ex": "The last episode was really exciting." },
+    { "id": "whatthink", "t": "What do you think?", "tr": "Sen ne düşünüyorsun?", "ex": "I like this one. What do you think?" }
+  ],
+  "dialogues": [
+    {
+      "id": "d1", "topic": "series", "title": "Kitap mı dizi mi?",
+      "speakers": { "A": "Ela", "B": "Noah" },
+      "lines": [
+        ["A", "Did you watch the new episode? What do you think?", "Yeni bölümü izledin mi? Ne düşünüyorsun?"],
+        ["B", "I think the series is good, but the book is better.", "Bence dizi iyi ama kitap daha iyi."],
+        ["A", "Really? Why?", "Gerçekten mi? Neden?"],
+        ["B", "Because the book is more detailed. The series is faster.", "Çünkü kitap daha ayrıntılı. Dizi daha hızlı."],
+        ["A", "I don't agree. The series is more exciting.", "Katılmıyorum. Dizi daha heyecanlı."],
+        ["B", "OK, the actors are great. I agree with that.", "Tamam, oyuncular harika. Buna katılıyorum."]
+      ],
+      "questions": [
+        { "q": "Noah'a göre hangisi daha iyi?", "options": ["Dizi", "Kitap", "İkisi aynı"], "a": 1 },
+        { "q": "Ela'ya göre dizi daha…", "options": ["sıkıcı", "heyecanlı", "uzun"], "a": 1 },
+        { "q": "İkisi neye katılıyor?", "options": ["Oyuncular harika", "Kitap kötü", "Dizi uzun"], "a": 0 }
+      ]
+    },
+    {
+      "id": "d2", "topic": "sports", "title": "En iyi oyuncu",
+      "speakers": { "A": "Ali", "B": "Jake" },
+      "lines": [
+        ["A", "In my opinion, Arda Güler is the best young player.", "Bana göre Arda Güler en iyi genç oyuncu."],
+        ["B", "He's good, but Lamine Yamal is faster.", "İyi ama Lamine Yamal daha hızlı."],
+        ["A", "Maybe. But Arda's passes are better.", "Belki. Ama Arda'nın pasları daha iyi."],
+        ["B", "That's true. Both are really talented.", "Doğru. İkisi de çok yetenekli."],
+        ["A", "I agree. The future of football is exciting!", "Katılıyorum. Futbolun geleceği heyecan verici!"]
+      ],
+      "questions": [
+        { "q": "Jake'e göre Lamine Yamal daha…", "options": ["hızlı", "uzun", "yaşlı"], "a": 0 },
+        { "q": "Ali'ye göre Arda'nın neyi daha iyi?", "options": ["Şutları", "Pasları", "Hızı"], "a": 1 },
+        { "q": "Sonunda neye karar veriyorlar?", "options": ["İkisi de yetenekli", "Yamal en iyisi", "Arda en hızlısı"], "a": 0 }
+      ]
+    },
+    {
+      "id": "d3", "topic": "games", "title": "Konsol mu bilgisayar mı?",
+      "speakers": { "A": "Mia", "B": "Efe" },
+      "lines": [
+        ["A", "Which is better for games, a console or a PC?", "Oyun için hangisi daha iyi, konsol mu bilgisayar mı?"],
+        ["B", "I think a console is easier. You just play.", "Bence konsol daha kolay. Sadece oynarsın."],
+        ["A", "But a PC is more powerful.", "Ama bilgisayar daha güçlü."],
+        ["B", "Yes, but it's more expensive too.", "Evet ama daha pahalı da."],
+        ["A", "True. Phones are the cheapest!", "Doğru. En ucuzu telefonlar!"],
+        ["B", "Ha ha, but the screen is the smallest.", "Ha ha, ama ekranı en küçük."]
+      ],
+      "questions": [
+        { "q": "Efe'ye göre konsol daha…", "options": ["kolay", "güçlü", "ucuz"], "a": 0 },
+        { "q": "Bilgisayarın dezavantajı ne?", "options": ["Daha pahalı", "Daha yavaş", "Daha küçük"], "a": 0 },
+        { "q": "Telefonun ekranı…", "options": ["en büyük", "en küçük", "en güzel"], "a": 1 }
+      ]
+    }
+  ],
+  "reading": {
+    "topic": "travel", "title": "İki şehir",
+    "text": "Last year I visited London and Barcelona. London is bigger than Barcelona, and it's more expensive. The weather in Barcelona is warmer and sunnier. In my opinion, London has the best museums, and most of them are free. But Barcelona has beautiful beaches. Which city is better? I think Barcelona is better in summer and London is more interesting in winter.",
+    "questions": [
+      { "q": "Hangi şehir daha büyük?", "options": ["Londra", "Barselona", "Aynı"], "a": 0 },
+      { "q": "Londra'nın müzeleri için ne deniyor?", "options": ["Pahalı", "Çoğu ücretsiz", "Küçük"], "a": 1 },
+      { "q": "Yazara göre yazın hangisi daha iyi?", "options": ["Londra", "Barselona", "İkisi de"], "a": 1 }
+    ]
+  },
+  "roleplay": [
+    { "tr": "Fikrini söyle: bu oyun çok eğlenceli.", "ask": "What do you think about this game?", "answers": ["I think it's really fun.", "I think it's fun.", "In my opinion, it's really fun."], "model": "I think it's really fun." },
+    { "tr": "Katılmadığını söyle.", "ask": "Maths is the most interesting subject!", "answers": ["I don't agree.", "I don't agree. *", "Sorry, I don't agree."], "model": "I don't agree. History is more interesting." },
+    { "tr": "Bir şeyi neden sevdiğini 'because' ile söyle.", "ask": "Why do you like your favourite series?", "answers": ["Because it's *.", "I like it because *.", "Because *."], "model": "Because it's funny and exciting." },
+    { "tr": "Karşı tarafın fikrini sor.", "ask": "I think the film was boring.", "answers": ["What do you think?", "Really? I think *.", "Really? Why?"], "model": "Really? Why?" }
+  ],
+  "test": [
+    { "type": "listen", "say": "In my opinion, the first film is better than the second.", "q": "Hangi film daha iyi?", "options": ["Birinci", "İkinci", "İkisi aynı"], "a": 0 },
+    { "type": "listen", "say": "I don't agree. I think it's boring.", "q": "Kişi…", "options": ["katılıyor", "katılmıyor", "kararsız"], "a": 1 },
+    { "type": "listen", "say": "Trains are faster than buses, but buses are cheaper.", "q": "Otobüsün avantajı ne?", "options": ["Daha hızlı", "Daha ucuz", "Daha rahat"], "a": 1 },
+    { "type": "choice", "q": "\"good\" kelimesinin karşılaştırma hali:", "options": ["gooder", "better", "more good"], "a": 1 },
+    { "type": "choice", "q": "\"This book is ___ interesting than that one.\"", "options": ["most", "more", "much"], "a": 1 },
+    { "type": "choice", "q": "\"because\" ne demek?", "options": ["ama", "çünkü", "belki"], "a": 1 },
+    { "type": "speak", "say": "I think the book is better than the film." },
+    { "type": "speak", "say": "In my opinion, it's the best game of the year." }
+  ]
+}

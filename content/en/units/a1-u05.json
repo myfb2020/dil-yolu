@@ -1,0 +1,100 @@
+{
+  "id": "a1-u05",
+  "level": "a1",
+  "title": "Kafede ve alışverişte",
+  "goal": "Sipariş vermek, fiyat sormak, kibarca istemek.",
+  "vocab": [
+    { "id": "idlike", "t": "I'd like…, please.", "tr": "…istiyorum, lütfen.", "ex": "I'd like a hot chocolate, please." },
+    { "id": "howmuch", "t": "How much is it?", "tr": "Ne kadar?", "ex": "How much is this T-shirt?" },
+    { "id": "anythingelse", "t": "Anything else?", "tr": "Başka bir şey?", "ex": "Anything else? No, thank you." },
+    { "id": "haveyou", "t": "Do you have…?", "tr": "…var mı?", "ex": "Do you have orange juice?" },
+    { "id": "here", "t": "Here you are.", "tr": "Buyurun.", "ex": "Here you are. Thank you!" },
+    { "id": "small", "t": "small / large", "tr": "küçük / büyük", "ex": "A large pizza, please." },
+    { "id": "euro", "t": "five pounds / five euros", "tr": "beş sterlin / beş avro", "ex": "It's five pounds." },
+    { "id": "cheap", "t": "cheap / expensive", "tr": "ucuz / pahalı", "ex": "This shop is expensive." },
+    { "id": "takeaway", "t": "to take away", "tr": "paket (götürmek için)", "ex": "Two burgers to take away, please." },
+    { "id": "card", "t": "Can I pay by card?", "tr": "Kartla ödeyebilir miyim?", "ex": "Can I pay by card? Yes, of course." },
+    { "id": "ofcourse", "t": "Of course.", "tr": "Tabii ki.", "ex": "Can I sit here? Of course." },
+    { "id": "thankyou", "t": "Thank you very much.", "tr": "Çok teşekkür ederim.", "ex": "Thank you very much. Bye!" }
+  ],
+  "dialogues": [
+    {
+      "id": "d1", "topic": "travel", "title": "Londra'da bir kafe",
+      "speakers": { "A": "Waiter", "B": "Zeynep" },
+      "lines": [
+        ["A", "Hello! What would you like?", "Merhaba! Ne alırsınız?"],
+        ["B", "I'd like a hot chocolate, please.", "Bir sıcak çikolata istiyorum, lütfen."],
+        ["A", "Small or large?", "Küçük mü büyük mü?"],
+        ["B", "Large, please. And a chocolate cake.", "Büyük, lütfen. Bir de çikolatalı kek."],
+        ["A", "Anything else?", "Başka bir şey?"],
+        ["B", "No, thank you. How much is it?", "Hayır, teşekkürler. Ne kadar?"],
+        ["A", "That's six pounds fifty.", "Altı sterlin elli peni."]
+      ],
+      "questions": [
+        { "q": "Zeynep ne içiyor?", "options": ["Çay", "Sıcak çikolata", "Portakal suyu"], "a": 1 },
+        { "q": "Hangi boy?", "options": ["Küçük", "Büyük", "Orta"], "a": 1 },
+        { "q": "Toplam ne kadar?", "options": ["5,50", "6,50", "16,50"], "a": 1 }
+      ]
+    },
+    {
+      "id": "d2", "topic": "sports", "title": "Spor ayakkabısı",
+      "speakers": { "A": "Assistant", "B": "Mert" },
+      "lines": [
+        ["A", "Hi! Can I help you?", "Merhaba! Yardımcı olabilir miyim?"],
+        ["B", "Yes. Do you have these trainers in size forty-two?", "Evet. Bu spor ayakkabıların 42 numarası var mı?"],
+        ["A", "Yes, we do. Here you are.", "Evet, var. Buyurun."],
+        ["B", "Thanks. How much are they?", "Teşekkürler. Ne kadar?"],
+        ["A", "They're sixty euros.", "Altmış avro."],
+        ["B", "That's expensive! Do you have cheap ones?", "Pahalı! Ucuz olanlar var mı?"]
+      ],
+      "questions": [
+        { "q": "Mert kaç numara giyiyor?", "options": ["40", "42", "44"], "a": 1 },
+        { "q": "Ayakkabı ne kadar?", "options": ["16 avro", "60 avro", "66 avro"], "a": 1 },
+        { "q": "Mert fiyat için ne düşünüyor?", "options": ["Ucuz", "Pahalı", "Normal"], "a": 1 }
+      ]
+    },
+    {
+      "id": "d3", "topic": "series", "title": "Film gecesi için pizza",
+      "speakers": { "A": "Pizza shop", "B": "Lara" },
+      "lines": [
+        ["A", "Mario's Pizza. Hello!", "Mario's Pizza. Merhaba!"],
+        ["B", "Hi! I'd like two large pizzas, please.", "Selam! İki büyük pizza istiyorum, lütfen."],
+        ["A", "Which pizzas would you like?", "Hangi pizzaları istersiniz?"],
+        ["B", "One margherita and one with chicken.", "Bir margarita ve bir tavuklu."],
+        ["A", "OK. To take away?", "Tamam. Paket mi?"],
+        ["B", "Yes. Can I pay by card?", "Evet. Kartla ödeyebilir miyim?"],
+        ["A", "Of course.", "Tabii ki."]
+      ],
+      "questions": [
+        { "q": "Lara kaç pizza istiyor?", "options": ["1", "2", "3"], "a": 1 },
+        { "q": "Pizzalardan biri…", "options": ["tavuklu", "sucuklu", "sebzeli"], "a": 0 },
+        { "q": "Nasıl ödeyecek?", "options": ["Nakit", "Kartla", "Bilinmiyor"], "a": 1 }
+      ]
+    }
+  ],
+  "reading": {
+    "topic": "music", "title": "Konser bileti",
+    "text": "City Music Festival. Saturday and Sunday, from 2 pm to 11 pm. Tickets: one day is twenty-five euros, two days are forty euros. Students can buy tickets for fifteen euros a day. You can buy food and drinks at the festival. You can't bring big bags. You can pay by card or cash.",
+    "questions": [
+      { "q": "Öğrenciler için bir günlük bilet ne kadar?", "options": ["15 avro", "25 avro", "40 avro"], "a": 0 },
+      { "q": "Festival saat kaçta başlıyor?", "options": ["12:00", "14:00", "23:00"], "a": 1 },
+      { "q": "Festivale ne götürülemez?", "options": ["Büyük çanta", "Kart", "Telefon"], "a": 0 }
+    ]
+  },
+  "roleplay": [
+    { "tr": "Bir portakal suyu iste.", "ask": "Hi! What would you like?", "answers": ["I'd like an orange juice, please.", "An orange juice, please.", "I'd like orange juice please."], "model": "I'd like an orange juice, please." },
+    { "tr": "Fiyatı sor.", "ask": "Here is your T-shirt.", "answers": ["How much is it?", "Thank you. How much is it?"], "model": "How much is it?" },
+    { "tr": "Başka bir şey istemediğini söyle.", "ask": "Anything else?", "answers": ["No, thank you.", "No, thanks.", "No thank you that's all."], "model": "No, thank you." },
+    { "tr": "Kartla ödeyip ödeyemeyeceğini sor.", "ask": "That's ten pounds.", "answers": ["Can I pay by card?", "Can I pay by card, please?"], "model": "Can I pay by card?" }
+  ],
+  "test": [
+    { "type": "listen", "say": "That's twelve euros, please.", "q": "Fiyat ne?", "options": ["2 avro", "12 avro", "20 avro"], "a": 1 },
+    { "type": "listen", "say": "Do you have small T-shirts?", "q": "Kişi ne soruyor?", "options": ["Küçük tişört var mı?", "Tişört ne kadar?", "Büyük tişört istiyor"], "a": 0 },
+    { "type": "listen", "say": "Two burgers to take away, please.", "q": "Siparişi nasıl istiyor?", "options": ["Masada", "Paket", "Eve servis"], "a": 1 },
+    { "type": "choice", "q": "Kibarca istemek için:", "options": ["I want a tea!", "I'd like a tea, please.", "Give tea."], "a": 1 },
+    { "type": "choice", "q": "\"Here you are.\" ne demek?", "options": ["Buradasın.", "Buyurun.", "Gel buraya."], "a": 1 },
+    { "type": "choice", "q": "\"Pahalı\" İngilizcesi:", "options": ["cheap", "expensive", "small"], "a": 1 },
+    { "type": "speak", "say": "I'd like a large pizza, please." },
+    { "type": "speak", "say": "How much is it? Can I pay by card?" }
+  ]
+}

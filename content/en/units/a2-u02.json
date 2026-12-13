@@ -1,0 +1,97 @@
+{
+  "id": "a2-u02",
+  "level": "a2",
+  "title": "Planlar ve davetler",
+  "goal": "Gelecek planlarını anlatmak, davet etmek, buluşma ayarlamak.",
+  "vocab": [
+    { "id": "goingto", "t": "I'm going to…", "tr": "…'eceğim (planlı)", "ex": "I'm going to visit my aunt." },
+    { "id": "areyoufree", "t": "Are you free on…?", "tr": "…günü boş musun?", "ex": "Are you free on Friday?" },
+    { "id": "wouldyou", "t": "Would you like to…?", "tr": "…ister misin?", "ex": "Would you like to come to my party?" },
+    { "id": "love_to", "t": "I'd love to!", "tr": "Çok isterim!", "ex": "A party? I'd love to!" },
+    { "id": "howabout", "t": "How about…?", "tr": "…'e ne dersin?", "ex": "How about Saturday afternoon?" },
+    { "id": "meet", "t": "Let's meet at…", "tr": "…'de buluşalım", "ex": "Let's meet at the bus stop." },
+    { "id": "tomorrow", "t": "tomorrow", "tr": "yarın", "ex": "See you tomorrow!" },
+    { "id": "nextweek", "t": "next week", "tr": "gelecek hafta", "ex": "We're going to have a test next week." },
+    { "id": "busy", "t": "I'm busy.", "tr": "Meşgulüm.", "ex": "Sorry, I'm busy on Sunday." },
+    { "id": "maybe", "t": "Maybe another time.", "tr": "Belki başka zaman.", "ex": "I can't today. Maybe another time." },
+    { "id": "perfect", "t": "Perfect!", "tr": "Mükemmel!", "ex": "Four o'clock? Perfect!" },
+    { "id": "willprob", "t": "I'll probably…", "tr": "Muhtemelen …'eceğim", "ex": "I'll probably stay at home." }
+  ],
+  "dialogues": [
+    {
+      "id": "d1", "topic": "series", "title": "Yeni sezon partisi",
+      "speakers": { "A": "Ada", "B": "Oliver" },
+      "lines": [
+        ["A", "The new season of my favourite series starts on Friday.", "En sevdiğim dizinin yeni sezonu cuma başlıyor."],
+        ["B", "Are you going to watch it with friends?", "Arkadaşlarınla mı izleyeceksin?"],
+        ["A", "Yes! Would you like to come?", "Evet! Gelmek ister misin?"],
+        ["B", "I'd love to! What time?", "Çok isterim! Saat kaçta?"],
+        ["A", "At eight. My mum is going to make popcorn.", "Sekizde. Annem patlamış mısır yapacak."],
+        ["B", "Perfect! I'll bring some drinks.", "Mükemmel! Ben de içecek getiririm."]
+      ],
+      "questions": [
+        { "q": "Yeni sezon ne zaman başlıyor?", "options": ["Cuma", "Cumartesi", "Pazar"], "a": 0 },
+        { "q": "Patlamış mısırı kim yapacak?", "options": ["Ada", "Ada'nın annesi", "Oliver"], "a": 1 },
+        { "q": "Oliver ne getirecek?", "options": ["Pizza", "İçecek", "Kek"], "a": 1 }
+      ]
+    },
+    {
+      "id": "d2", "topic": "sports", "title": "Koşu planı",
+      "speakers": { "A": "Ipek", "B": "Sam" },
+      "lines": [
+        ["A", "Are you free on Sunday morning?", "Pazar sabahı boş musun?"],
+        ["B", "I think so. Why?", "Sanırım. Neden?"],
+        ["A", "I'm going to run five kilometres in the park. Join me!", "Parkta beş kilometre koşacağım. Bana katıl!"],
+        ["B", "Five kilometres? That's a lot!", "Beş kilometre mi? Çok fazla!"],
+        ["A", "We can walk a little too. How about nine o'clock?", "Biraz da yürüyebiliriz. Saat dokuza ne dersin?"],
+        ["B", "OK. Let's meet at the park gate.", "Tamam. Park kapısında buluşalım."]
+      ],
+      "questions": [
+        { "q": "İpek ne yapacak?", "options": ["5 km koşu", "Yüzme", "Bisiklet"], "a": 0 },
+        { "q": "Saat kaçta buluşacaklar?", "options": ["8:00", "9:00", "10:00"], "a": 1 },
+        { "q": "Nerede buluşacaklar?", "options": ["Park kapısında", "Okulda", "Otobüs durağında"], "a": 0 }
+      ]
+    },
+    {
+      "id": "d3", "topic": "travel", "title": "Yaz tatili planı",
+      "speakers": { "A": "Grandma", "B": "Bora" },
+      "lines": [
+        ["A", "What are you going to do in the summer, Bora?", "Yazın ne yapacaksın Bora?"],
+        ["B", "We're going to visit my uncle in Germany.", "Almanya'daki amcamı ziyaret edeceğiz."],
+        ["A", "How lovely! How long are you going to stay?", "Ne güzel! Ne kadar kalacaksınız?"],
+        ["B", "Two weeks. Then I'll probably go to a summer camp.", "İki hafta. Sonra muhtemelen bir yaz kampına giderim."],
+        ["A", "Don't forget to call me!", "Beni aramayı unutma!"]
+      ],
+      "questions": [
+        { "q": "Bora kimi ziyaret edecek?", "options": ["Teyzesini", "Amcasını", "Kuzenini"], "a": 1 },
+        { "q": "Nereye gidecekler?", "options": ["İtalya", "Almanya", "Fransa"], "a": 1 },
+        { "q": "Ne kadar kalacaklar?", "options": ["Bir hafta", "İki hafta", "Bir ay"], "a": 1 }
+      ]
+    }
+  ],
+  "reading": {
+    "topic": "music", "title": "Grup mesajı",
+    "text": "Hi everyone! Our band is going to play at the youth centre next Saturday. We're going to start at seven o'clock and play for one hour. After that, there's going to be a small party with pizza. Tickets are free, but please bring a friend! We'll probably practise on Thursday and Friday after school. Can you help us with the posters? Thanks! – Deniz",
+    "questions": [
+      { "q": "Grup nerede çalacak?", "options": ["Okulda", "Gençlik merkezinde", "Parkta"], "a": 1 },
+      { "q": "Biletler ne kadar?", "options": ["Ücretsiz", "5 avro", "10 avro"], "a": 0 },
+      { "q": "Deniz ne için yardım istiyor?", "options": ["Afişler", "Pizza", "Müzik aletleri"], "a": 0 }
+    ]
+  },
+  "roleplay": [
+    { "tr": "Daveti çok isteyerek kabul et.", "ask": "Would you like to come to my party?", "answers": ["I'd love to!", "Yes, I'd love to!", "I'd love to. Thank you!"], "model": "I'd love to!" },
+    { "tr": "Hafta sonu planını söyle (…going to…).", "ask": "What are you going to do this weekend?", "answers": ["I'm going to *.", "I am going to *.", "I'll probably *."], "model": "I'm going to play football with my friends." },
+    { "tr": "Başka bir gün öner: cumartesi.", "ask": "Can we meet on Friday?", "answers": ["How about Saturday?", "Sorry, I'm busy. How about Saturday?"], "model": "Sorry, I'm busy. How about Saturday?" },
+    { "tr": "Kibarca reddet ve başka zaman de.", "ask": "Do you want to go shopping today?", "answers": ["Sorry, I can't. Maybe another time.", "Maybe another time.", "Sorry, I'm busy. Maybe another time."], "model": "Sorry, I can't. Maybe another time." }
+  ],
+  "test": [
+    { "type": "listen", "say": "I'm going to visit my cousins next week.", "q": "Ne zaman ziyaret edecek?", "options": ["Bu hafta", "Gelecek hafta", "Geçen hafta"], "a": 1 },
+    { "type": "listen", "say": "How about meeting at the bus stop at five?", "q": "Buluşma yeri ve saati?", "options": ["Durakta, 5'te", "Okulda, 5'te", "Durakta, 9'da"], "a": 0 },
+    { "type": "listen", "say": "Sorry, I'm busy on Sunday. Maybe another time.", "q": "Kişi pazar günü…", "options": ["müsait", "meşgul", "hasta"], "a": 1 },
+    { "type": "choice", "q": "\"Would you like to come?\" — kabul:", "options": ["I'd love to!", "I'm going to.", "Yes, I would like."], "a": 0 },
+    { "type": "choice", "q": "\"We ___ going to watch a film.\"", "options": ["is", "are", "am"], "a": 1 },
+    { "type": "choice", "q": "\"How about Saturday?\" ne demek?", "options": ["Cumartesi nasıldı?", "Cumartesiye ne dersin?", "Cumartesi ne yaptın?"], "a": 1 },
+    { "type": "speak", "say": "Would you like to come to the cinema tomorrow?" },
+    { "type": "speak", "say": "I'm going to visit my uncle next summer." }
+  ]
+}

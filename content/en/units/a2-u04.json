@@ -1,0 +1,98 @@
+{
+  "id": "a2-u04",
+  "level": "a2",
+  "title": "Yolculukta İngilizce",
+  "goal": "Havalimanında, otelde ve sokakta yol sorup anlamak.",
+  "vocab": [
+    { "id": "excuseme", "t": "Excuse me, where is…?", "tr": "Afedersiniz, … nerede?", "ex": "Excuse me, where is the station?" },
+    { "id": "straight", "t": "Go straight on.", "tr": "Düz gidin.", "ex": "Go straight on for two minutes." },
+    { "id": "turnleft", "t": "Turn left / right.", "tr": "Sola / sağa dönün.", "ex": "Turn left at the traffic lights." },
+    { "id": "next", "t": "next to", "tr": "…'nin yanında", "ex": "The café is next to the bank." },
+    { "id": "opposite", "t": "opposite", "tr": "…'nin karşısında", "ex": "The museum is opposite the park." },
+    { "id": "far", "t": "Is it far?", "tr": "Uzak mı?", "ex": "Is it far from here?" },
+    { "id": "ticket", "t": "a return ticket", "tr": "gidiş-dönüş bilet", "ex": "A return ticket to Oxford, please." },
+    { "id": "gate", "t": "gate / boarding pass", "tr": "kapı / biniş kartı", "ex": "Your gate is B12." },
+    { "id": "passport", "t": "passport", "tr": "pasaport", "ex": "Can I see your passport, please?" },
+    { "id": "booking", "t": "I have a booking.", "tr": "Rezervasyonum var.", "ex": "Hello, I have a booking for two nights." },
+    { "id": "lost", "t": "I'm lost.", "tr": "Kayboldum.", "ex": "Sorry, I'm lost. Can you help me?" },
+    { "id": "repeat", "t": "Can you say that again, please?", "tr": "Tekrar söyler misiniz, lütfen?", "ex": "Sorry, can you say that again, please?" }
+  ],
+  "dialogues": [
+    {
+      "id": "d1", "topic": "travel", "title": "Havalimanında",
+      "speakers": { "A": "Officer", "B": "Yağmur" },
+      "lines": [
+        ["A", "Good morning. Can I see your passport, please?", "Günaydın. Pasaportunuzu görebilir miyim, lütfen?"],
+        ["B", "Here you are.", "Buyurun."],
+        ["A", "Why are you visiting the UK?", "Birleşik Krallık'ı neden ziyaret ediyorsunuz?"],
+        ["B", "I'm going to study English at a summer school.", "Bir yaz okulunda İngilizce okuyacağım."],
+        ["A", "How long are you staying?", "Ne kadar kalacaksınız?"],
+        ["B", "Three weeks.", "Üç hafta."],
+        ["A", "Thank you. Enjoy your stay.", "Teşekkürler. İyi eğlenceler."]
+      ],
+      "questions": [
+        { "q": "Yağmur neden geliyor?", "options": ["Tatil", "Yaz okulu", "Akraba ziyareti"], "a": 1 },
+        { "q": "Ne kadar kalacak?", "options": ["Üç gün", "Üç hafta", "Üç ay"], "a": 1 },
+        { "q": "Memur ne istedi?", "options": ["Bilet", "Pasaport", "Para"], "a": 1 }
+      ]
+    },
+    {
+      "id": "d2", "topic": "sports", "title": "Stadyumu bulmak",
+      "speakers": { "A": "Kuzey", "B": "Woman" },
+      "lines": [
+        ["A", "Excuse me, I'm lost. Where is the stadium?", "Afedersiniz, kayboldum. Stadyum nerede?"],
+        ["B", "Go straight on and turn right at the traffic lights.", "Düz gidin ve trafik ışıklarında sağa dönün."],
+        ["A", "Sorry, can you say that again, please?", "Pardon, tekrar söyler misiniz, lütfen?"],
+        ["B", "Straight on, then right at the lights. It's opposite the big supermarket.", "Düz, sonra ışıklarda sağ. Büyük süpermarketin karşısında."],
+        ["A", "Is it far?", "Uzak mı?"],
+        ["B", "No, it's about ten minutes on foot.", "Hayır, yürüyerek yaklaşık on dakika."]
+      ],
+      "questions": [
+        { "q": "Işıklarda hangi yöne dönmeli?", "options": ["Sola", "Sağa", "Geri"], "a": 1 },
+        { "q": "Stadyum neyin karşısında?", "options": ["Okulun", "Süpermarketin", "İstasyonun"], "a": 1 },
+        { "q": "Yürüyerek ne kadar sürer?", "options": ["5 dakika", "10 dakika", "30 dakika"], "a": 1 }
+      ]
+    },
+    {
+      "id": "d3", "topic": "music", "title": "Festival oteli",
+      "speakers": { "A": "Receptionist", "B": "Ilgaz" },
+      "lines": [
+        ["A", "Hello, welcome to the Star Hotel.", "Merhaba, Star Otel'e hoş geldiniz."],
+        ["B", "Hi. I have a booking for two nights. My name is Ilgaz Demir.", "Merhaba. İki gecelik rezervasyonum var. Adım Ilgaz Demir."],
+        ["A", "Yes, room 214. Are you here for the music festival?", "Evet, oda 214. Müzik festivali için mi geldiniz?"],
+        ["B", "Yes! How do I get there?", "Evet! Oraya nasıl giderim?"],
+        ["A", "Take bus number nine. The bus stop is next to the hotel.", "Dokuz numaralı otobüse binin. Durak otelin yanında."]
+      ],
+      "questions": [
+        { "q": "Kaç gecelik rezervasyon?", "options": ["Bir", "İki", "Üç"], "a": 1 },
+        { "q": "Oda numarası?", "options": ["114", "214", "240"], "a": 1 },
+        { "q": "Festivale hangi otobüs gider?", "options": ["5", "9", "19"], "a": 1 }
+      ]
+    }
+  ],
+  "reading": {
+    "topic": "games", "title": "Hazine avı ipuçları",
+    "text": "Welcome to the city treasure hunt! Clue one: start at the old clock tower. Go straight on and take the second street on the left. Walk past the library. The next clue is in the small park opposite the cinema. Look under the green bench. Be quick – the first team to find the treasure wins free tickets to the escape room!",
+    "questions": [
+      { "q": "Hazine avı nerede başlıyor?", "options": ["Kütüphane", "Saat kulesi", "Sinema"], "a": 1 },
+      { "q": "Hangi sokağa dönülüyor?", "options": ["Sağdaki ilk", "Soldaki ikinci", "Soldaki ilk"], "a": 1 },
+      { "q": "Sonraki ipucu nerede?", "options": ["Yeşil bankın altında", "Kütüphanede", "Sinemada"], "a": 0 }
+    ]
+  },
+  "roleplay": [
+    { "tr": "Kibarca istasyonun yerini sor.", "ask": "Can I help you?", "answers": ["Excuse me, where is the station?", "Yes, where is the station, please?", "Where is the station?"], "model": "Excuse me, where is the station?" },
+    { "tr": "Anlamadın: tekrar söylemesini iste.", "ask": "Go straight on, take the third left and then it's on your right.", "answers": ["Sorry, can you say that again, please?", "Can you say that again, please?", "Sorry, can you repeat that, please?"], "model": "Sorry, can you say that again, please?" },
+    { "tr": "Otelde rezervasyonun olduğunu söyle.", "ask": "Good evening. How can I help you?", "answers": ["I have a booking.", "Hi, I have a booking for * nights.", "I have a booking. My name is *."], "model": "Hi, I have a booking for two nights." },
+    { "tr": "Uzak olup olmadığını sor.", "ask": "The museum is near the river.", "answers": ["Is it far?", "Is it far from here?"], "model": "Is it far from here?" }
+  ],
+  "test": [
+    { "type": "listen", "say": "Turn left at the traffic lights and the bank is on your right.", "q": "Işıklarda hangi yöne?", "options": ["Sola", "Sağa", "Düz"], "a": 0 },
+    { "type": "listen", "say": "The café is next to the cinema.", "q": "Kafe nerede?", "options": ["Sinemanın karşısında", "Sinemanın yanında", "Sinemanın içinde"], "a": 1 },
+    { "type": "listen", "say": "Your flight leaves from gate B twelve.", "q": "Kapı numarası?", "options": ["B2", "B12", "D12"], "a": 1 },
+    { "type": "choice", "q": "\"opposite\" ne demek?", "options": ["yanında", "karşısında", "arkasında"], "a": 1 },
+    { "type": "choice", "q": "Yolu kaybettiğini söylemek için:", "options": ["I'm lost.", "I'm last.", "I lose."], "a": 0 },
+    { "type": "choice", "q": "\"gidiş-dönüş bilet\":", "options": ["a single ticket", "a return ticket", "a back ticket"], "a": 1 },
+    { "type": "speak", "say": "Excuse me, where is the train station?" },
+    { "type": "speak", "say": "Sorry, can you say that again, please?" }
+  ]
+}
