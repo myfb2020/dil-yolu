@@ -59,6 +59,7 @@ function route() {
   const view = routes[name] || home;
   if (S().profile.onboarded === false && name !== 'hos-geldin') { location.hash = '#/hos-geldin'; return; }
   sp.stopSpeaking();
+  sp.releaseAudio();
   view(...args.map(decodeURIComponent));
 }
 

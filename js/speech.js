@@ -61,6 +61,7 @@ export function speak(text, { lang = 'en-US', rate = 1, speaker = 0 } = {}) {
 }
 
 // ---------- Konuşma tanıma ----------
+// Mikrofon yalnızca kullanıcı 🎤'a dokununca açılır ve cevap gelir gelmez kapanır.
 const Recognition = typeof window !== 'undefined' ? window.SpeechRecognition || window.webkitSpeechRecognition : null;
 
 export function sttSupported() {
@@ -77,44 +78,56 @@ export function isIOS() {
   return /iPhone|iPad|iPod/.test(ua) || (ua.includes('Mac') && 'ontouchend' in document);
 }
 
-let active = null;
+let activeRec = null; // çalışan tanıma
+let cancelListen = null; // bekleyen listen() sözünü iptal eder
+
+function killRec(rec) {
+  if (!rec) return;
+  rec.onresult = rec.onerror = rec.onend = null;
+  try { rec.abort(); } catch { try { rec.stop(); } catch { /* yoksay */ } }
+}
 
 // Dinler ve {alternatives:[{transcript, confidence}]} döner. Hata kodu ile reddeder.
 export function listen(lang = 'en-US', { maxMs = 9000 } = {}) {
+  stopListening();
   return new Promise((resolve, reject) => {
     if (!Recognition) return reject(Object.assign(new Error('unsupported'), { code: 'unsupported' }));
     stopSpeaking();
     const rec = new Recognition();
-    active = rec;
+    activeRec = rec;
     rec.lang = lang;
     rec.interimResults = false;
     rec.maxAlternatives = 4;
     rec.continuous = false;
-    let got = null;
     let settled = false;
-    const end = (fn, val) => { if (!settled) { settled = true; clearTimeout(t); active = null; fn(val); } };
+    let timer = null;
+    const end = (fn, val) => {
+      if (settled) return;
+      settled = true;
+      clearTimeout(timer);
+      if (activeRec === rec) { activeRec = null; cancelListen = null; }
+      killRec(rec); // cevap gelir gelmez mikrofonu kapat
+      fn(val);
+    };
+    cancelListen = () => end(reject, Object.assign(new Error('aborted'), { code: 'aborted' }));
     rec.onresult = (e) => {
       const res = e.results[0];
       const alts = [];
       for (let i = 0; i < res.length; i++) alts.push({ transcript: res[i].transcript, confidence: res[i].confidence || 0 });
-      got = alts;
       end(resolve, { alternatives: alts });
     };
     rec.onerror = (e) => end(reject, Object.assign(new Error(e.error || 'error'), { code: e.error || 'error' }));
-    rec.onend = () => {
-      if (got) end(resolve, { alternatives: got });
-      else end(reject, Object.assign(new Error('no-speech'), { code: 'no-speech' }));
-    };
-    const t = setTimeout(() => { try { rec.stop(); } catch { /* yoksay */ } }, maxMs);
+    rec.onend = () => end(reject, Object.assign(new Error('no-speech'), { code: 'no-speech' }));
+    timer = setTimeout(() => end(reject, Object.assign(new Error('no-speech'), { code: 'no-speech' })), maxMs);
     try { rec.start(); } catch (e) { end(reject, Object.assign(e, { code: 'start-failed' })); }
   });
 }
 
 export function stopListening() {
-  if (active) { try { active.stop(); } catch { /* yoksay */ } }
+  if (cancelListen) cancelListen();
+  else if (activeRec) { killRec(activeRec); activeRec = null; }
 }
 
-// Tanıma hatası, kalıcı bir "bu ortamda çalışmıyor" durumu mu?
 export function isFatalSttError(code) {
   return ['not-allowed', 'service-not-allowed', 'unsupported', 'start-failed', 'audio-capture', 'language-not-supported'].includes(code);
 }
@@ -124,23 +137,62 @@ export function recorderSupported() {
   return typeof window !== 'undefined' && !!window.MediaRecorder && !!navigator.mediaDevices?.getUserMedia;
 }
 
-let stream = null;
+let stream = null; // yalnızca kayıt sürerken açık
+let recorder = null;
 
+// Bir kayıt yapar; bittiğinde mikrofon akışını tamamen kapatır.
 export async function record(maxMs = 6000, onStart) {
-  if (!stream) stream = await navigator.mediaDevices.getUserMedia({ audio: true });
-  const mime = ['audio/mp4', 'audio/webm', ''].find((m) => m === '' || MediaRecorder.isTypeSupported?.(m));
-  const mr = new MediaRecorder(stream, mime ? { mimeType: mime } : undefined);
+  stopRecording();
+  const s = await navigator.mediaDevices.getUserMedia({ audio: true });
+  stream = s;
+  let mr;
+  try {
+    const mime = ['audio/mp4', 'audio/webm', ''].find((m) => m === '' || MediaRecorder.isTypeSupported?.(m));
+    mr = new MediaRecorder(s, mime ? { mimeType: mime } : undefined);
+  } catch (e) {
+    releaseMic();
+    throw e;
+  }
+  recorder = mr;
   const chunks = [];
   mr.ondataavailable = (e) => e.data.size && chunks.push(e.data);
-  const stopped = new Promise((r) => { mr.onstop = r; });
+  const stopped = new Promise((r) => { mr.onstop = r; mr.onerror = r; });
   mr.start();
   onStart?.(() => mr.state === 'recording' && mr.stop());
   const t = setTimeout(() => mr.state === 'recording' && mr.stop(), maxMs);
   await stopped;
   clearTimeout(t);
+  if (recorder === mr) recorder = null;
+  if (stream === s) releaseMic();
+  else s.getTracks().forEach((tr) => tr.stop());
   return URL.createObjectURL(new Blob(chunks, { type: mr.mimeType || 'audio/mp4' }));
+}
+
+function stopRecording() {
+  if (recorder && recorder.state === 'recording') { try { recorder.stop(); } catch { /* yoksay */ } }
+  recorder = null;
 }
 
 export function releaseMic() {
   if (stream) { stream.getTracks().forEach((t) => t.stop()); stream = null; }
+}
+
+// Mikrofonu kullanan her şeyi kapatır: tanıma, kayıt, akış.
+export function releaseAudio() {
+  stopListening();
+  stopRecording();
+  releaseMic();
+}
+
+export function micInUse() {
+  return !!(activeRec || recorder || stream);
+}
+
+// Uygulama arka plana geçince veya sayfa kapanınca mikrofonu kapat
+if (typeof document !== 'undefined') {
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'hidden') { releaseAudio(); stopSpeaking(); }
+  });
+  window.addEventListener('pagehide', () => { releaseAudio(); stopSpeaking(); });
+  window.addEventListener('blur', () => { if (document.visibilityState === 'hidden') releaseAudio(); });
 }

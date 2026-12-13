@@ -68,6 +68,7 @@ python3 -m http.server 8765      # yerel sunucu
 npm test                         # puanlama, aralıklı tekrar, seri ve rozet testleri
 npm run check                    # içerik doğrulama
 node tests/e2e.mjs               # iPhone ekranında uçtan uca test (Playwright)
+node tests/mic.e2e.mjs           # mikrofon yalnızca konuşurken açık mı
 node tools/build-sw.mjs          # kod/içerik değişince sw.js'i yeniden üret
 ```
 

@@ -128,7 +128,7 @@ export function runFlow(root, flow, { onExit }) {
   const exit = () => {
     alive++;
     sp.stopSpeaking();
-    sp.stopListening();
+    sp.releaseAudio();
     logTime((Date.now() - stepStart) / 1000);
     persist();
     onExit();
@@ -157,6 +157,7 @@ export function runFlow(root, flow, { onExit }) {
     const next = () => {
       if (!isAlive()) return;
       sp.stopSpeaking();
+      sp.releaseAudio();
       logTime((Date.now() - stepStart) / 1000);
       stepStart = Date.now();
       flow.i++;
@@ -181,6 +182,7 @@ function mountSpeak(el, { targets, lang, modelText, onResult }) {
   let best = null;
 
   function draw() {
+    sp.releaseAudio();
     const mode = speechMode(sp.sttSupported());
     el.innerHTML = `
       <div class="speak">
@@ -210,7 +212,8 @@ function mountSpeak(el, { targets, lang, modelText, onResult }) {
           status.textContent = 'Tekrar denemek için yine dokun';
           onResult(r.score, false, r);
         } catch (e) {
-          if (e.code === 'no-speech' || e.code === 'aborted') status.textContent = 'Sesini duyamadım. Tekrar dokun ve biraz daha yüksek sesle söyle.';
+          if (e.code === 'aborted') status.textContent = 'Durduruldu. Tekrar denemek için dokun.';
+          else if (e.code === 'no-speech') status.textContent = 'Sesini duyamadım. Tekrar dokun ve biraz daha yüksek sesle söyle.';
           else if (e.code === 'network') status.textContent = 'Konuşma tanıma için internet gerekli.';
           else if (sp.isFatalSttError(e.code)) {
             ctx.sttBroken = true;

@@ -1,5 +1,5 @@
 // Bu dosya tools/build-sw.mjs ile üretilir — elle düzenleme.
-const VERSION = 'dy-274d99b827';
+const VERSION = 'dy-ae45c1c7ad';
 const FILES = [
  "./",
  "index.html",
